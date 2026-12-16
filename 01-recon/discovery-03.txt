@@ -1,0 +1,8 @@
+ _____________________________________________________________________________
+   IP            At MAC Address     Count     Len  MAC Vendor / Hostname      
+ -----------------------------------------------------------------------------
+ 192.168.56.1    0a:00:27:00:00:09      1      60  Unknown vendor
+ 192.168.56.100  08:00:27:2e:8c:e0      1      60  PCS Systemtechnik GmbH
+ 192.168.56.105  08:00:27:c5:79:a6      1      60  PCS Systemtechnik GmbH
+
+-- Active scan completed, 3 Hosts found.
