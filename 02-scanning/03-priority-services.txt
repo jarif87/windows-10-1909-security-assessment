@@ -1,0 +1,6 @@
+# Nmap 7.991 scan initiated Wed Dec 16 09:46:33 2026 as: /usr/lib/nmap/nmap -sV -sC -p 445,3389,5985 -oN 03-priority-services.txt 192.168.56.105
+sudo nmap -sV -sC -p 445,3389,5985 192.168.56.105 -oN 03-priority-services.txt
+Starting Nmap 7.991 ( https://nmap.org ) at 2026-12-16 09:46 -0500
+nmap: massdns.cc:763: bool DNS::ResolverImpl::resolve_nsock(): Assertion `new_reqs.empty()' failed.
+zsh: abort      sudo nmap -sV -sC -p 445,3389,5985 192.168.56.105 -oN 03-priority-services.tx
+                                                                                                   

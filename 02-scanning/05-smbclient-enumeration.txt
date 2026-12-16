@@ -1,0 +1,4 @@
+
+smbclient -L //192.168.56.105/ -N 2>&1 | tee 05-smbclient-enumeration.txt
+
+do_connect: Connection to 192.168.56.105 failed (Error NT_STATUS_IO_TIMEOUT)

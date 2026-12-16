@@ -1,0 +1,6 @@
+# Nmap 7.991 scan initiated Wed Dec 16 09:45:57 2026 as: /usr/lib/nmap/nmap -sV -sC -p- -T3 --reason -oN 02-full-port-service-scan.txt 192.168.56.105
+sudo nmap -sV -sC -p- -T3 --reason 192.168.56.105 -oN 02-full-port-service-scan.txt
+Starting Nmap 7.991 ( https://nmap.org ) at 2026-12-16 09:45 -0500
+nmap: massdns.cc:763: bool DNS::ResolverImpl::resolve_nsock(): Assertion `new_reqs.empty()' failed.
+zsh: abort      sudo nmap -sV -sC -p- -T3 --reason 192.168.56.105 -oN 
+                                                                                  

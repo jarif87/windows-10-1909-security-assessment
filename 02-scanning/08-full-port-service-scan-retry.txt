@@ -1,0 +1,9 @@
+# Nmap 7.991 scan initiated Wed Dec 16 10:07:06 2026 as: /usr/lib/nmap/nmap -n -Pn -sT -sV -sC -p- -T3 --reason -oN 08-full-port-service-scan-retry.txt 192.168.56.105
+Nmap scan report for 192.168.56.105
+Host is up, received user-set (0.0027s latency).
+Not shown: 65534 filtered tcp ports (no-response)
+PORT     STATE SERVICE    REASON  VERSION
+7680/tcp open  pando-pub? syn-ack
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Wed Dec 16 10:33:46 2026 -- 1 IP address (1 host up) scanned in 1600.24 seconds
